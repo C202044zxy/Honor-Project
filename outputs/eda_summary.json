@@ -1,0 +1,84 @@
+{
+  "dataset": "MGTAB",
+  "num_nodes": 10199,
+  "num_human": 7451,
+  "num_malicious": 2748,
+  "malicious_ratio": 0.26943818021374644,
+  "imbalance_ratio_neg_to_pos": 2.7114264919941777,
+  "total_edges": 1700108,
+  "num_relations": 7,
+  "raw_feature_dim": 788,
+  "meta_num_dim": 10,
+  "meta_cat_dim": 10,
+  "text_emb_dim": 768,
+  "nan_count": 0,
+  "inf_count": 0,
+  "zero_text_users": 387,
+  "median_degree_human": 182.0,
+  "median_degree_malicious": 103.0,
+  "mean_degree_human": 407.3808884713461,
+  "mean_degree_malicious": 132.75873362445415,
+  "num_communities": 767,
+  "num_large_communities_ge20": 4,
+  "num_mixed_communities": 9,
+  "malicious_in_benign_majority_communities": 2469,
+  "structural_camouflage_rate": 0.898471615720524,
+  "relations": [
+    {
+      "id": 0,
+      "name": "followers",
+      "edges": 308120,
+      "homophily": 0.9326626062393188,
+      "heterophily": 0.06733739376068115,
+      "mal_to_human_frac": 0.987670776407864
+    },
+    {
+      "id": 1,
+      "name": "friends",
+      "edges": 412575,
+      "homophily": 0.8946809768676758,
+      "heterophily": 0.10531902313232422,
+      "mal_to_human_frac": 0.9940747180343621
+    },
+    {
+      "id": 2,
+      "name": "mention",
+      "edges": 114516,
+      "homophily": 0.8642635345458984,
+      "heterophily": 0.13573646545410156,
+      "mal_to_human_frac": 0.9805702750441585
+    },
+    {
+      "id": 3,
+      "name": "reply",
+      "edges": 223466,
+      "homophily": 0.9932920336723328,
+      "heterophily": 0.006707966327667236,
+      "mal_to_human_frac": 0.2540677966101695
+    },
+    {
+      "id": 4,
+      "name": "quoted",
+      "edges": 77631,
+      "homophily": 0.9631590247154236,
+      "heterophily": 0.036840975284576416,
+      "mal_to_human_frac": 0.9216886883660973
+    },
+    {
+      "id": 5,
+      "name": "url",
+      "edges": 263800,
+      "homophily": 0.7052047252655029,
+      "heterophily": 0.29479527473449707,
+      "mal_to_human_frac": 0.8296916675557452
+    },
+    {
+      "id": 6,
+      "name": "hashtag",
+      "edges": 300000,
+      "homophily": 0.6544033288955688,
+      "heterophily": 0.34559667110443115,
+      "mal_to_human_frac": 0.7861497399190185
+    }
+  ]
+}

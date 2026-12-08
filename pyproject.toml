@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "compromise-early-warning"
+version = "0.1.0"
+description = "Early Warning of Social Media Account Compromise Risk via Imbalance-Aware Multi-Source Heterogeneous Graph Learning"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.4.0",
+    "torch_geometric>=2.5.0",
+    "scikit-learn>=1.5.0",
+    "xgboost>=2.1.0",
+    "networkx>=3.3",
+    "numpy>=1.26.0",
+    "pandas>=2.2.0",
+    "scipy>=1.13.0",
+    "matplotlib>=3.9.0",
+    "seaborn>=0.13.0",
+    "pyyaml>=6.0.1",
+    "tqdm>=4.66.0",
+    "gdown>=5.2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
